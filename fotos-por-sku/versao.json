@@ -1,0 +1,4 @@
+{
+  "version": "0.7.15",
+  "notes": "Remove confirmacao acima de 8 fotos, remove aviso de corte e adiciona Desselecionar na barra de download."
+}
